@@ -1,0 +1,4 @@
+repository "Hide And Seek@tj_wasd_ss@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
